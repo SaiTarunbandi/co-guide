@@ -1,0 +1,96 @@
+/* Profile Section */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid white;
+
+}
+
+.profile-pic {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.logout-btn {
+  color: rgb(11, 17, 104);
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.profile-name {
+  font-size: 15px;
+  color: white;
+  font-weight: 500;
+}
+
+/* Dashboard layout */
+.dashboard-wrapper {
+  padding: 40px 20px;
+  background-color: #f3f4f6;
+  min-height: calc(100vh - 64px);
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 26px;
+  color: #00796b;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+/* Grid for dashboard cards */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Dashboard cards */
+.dashboard-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.dashboard-card p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Buttons inside dashboard cards */
+.dashboard-btn {
+  background-color: #00796b;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.dashboard-btn:hover {
+  background-color: #004d40;
+}

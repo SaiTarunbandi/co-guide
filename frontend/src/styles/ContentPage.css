@@ -1,0 +1,139 @@
+.page {
+  padding: 25px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+}
+
+/* Back button */
+.back-btn {
+  background: none;
+  border: none;
+  color: #0066cc;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+/* Main card */
+.card {
+  background: #ffffff;
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.title {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* Side headings (Definition, Examples, Applications etc.) */
+.text strong,
+.side-heading {
+  font-size: 18px;
+  /* Slightly smaller */
+  font-weight: normal;
+  /* Removed bold */
+  display: block;
+  margin-top: 12px;
+  /* Less top space */
+  margin-bottom: 4px;
+  /* Less bottom space */
+  color: #111;
+}
+
+/* Standard paragraphs */
+/* Standard paragraphs */
+.text {
+  position: relative;
+  margin-bottom: 6px;
+  /* Tight spacing */
+  line-height: 1.5;
+  font-size: 16px;
+  /* Reverted to 16px */
+  color: #333;
+}
+
+/* Highlighted headings */
+.content-heading {
+  font-size: 22px !important;
+  /* Larger font */
+  font-weight: 800 !important;
+  /* Extra bold */
+  margin-top: 24px;
+  margin-bottom: 8px;
+  color: #000;
+  display: block;
+}
+
+.primary-btn {
+  margin-top: 30px;
+  padding: 12px 28px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background-color: #004999;
+}
+
+/* Quiz styles */
+.question {
+  font-weight: 700;
+  /* Bold */
+  font-size: 18px;
+  /* Slightly larger */
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.option {
+  display: flex;
+  /* Flexbox for alignment */
+  align-items: center;
+  /* Center vertically */
+  gap: 10px;
+  /* Space between radio and text */
+  margin-left: 10px;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* Ensure radio button is visible */
+.option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #0066cc;
+  /* Custom color for the check circle */
+  cursor: pointer;
+}
+
+.answer {
+  margin-top: 6px;
+  color: green;
+  font-weight: bold;
+}
+
+.score {
+  margin-top: 25px;
+  font-size: 20px;
+  font-weight: bold;
+}

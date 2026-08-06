@@ -1,0 +1,143 @@
+body {
+  background-size: cover;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: transparent;
+  color: #1a1a1a;
+}
+
+.page {
+  background: url("./assets/background.jpg") no-repeat center center fixed;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: transparent;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.auth-buttons button {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.auth-buttons button:hover {
+  background-color: #00337a;
+}
+
+section.hero {
+  text-align: center;
+  padding: 100px 20px 60px;
+  background: transparent;
+}
+
+.hero h1 {
+  font-size: 64px;
+  font-weight: 700;
+  color: #1c7af4;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #ffffff;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+section.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 60px 40px;
+  background-color: transparent;
+}
+
+.feature {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  width: 300px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.feature p {
+  color: #f7f8f9f7;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+}
+
+.feature h3 {
+  color: #1c7af4;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background-color: #004aad;
+  color: white;
+  font-size: 14px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 60px;
+}
+
+.navbar-left {
+  display: flex;
+  flex-direction: column;
+  /* 👈 places back link below Co-Guide */
+  align-items: flex-start;
+}
+
+.navbar .logo-text {
+  font-size: 50px;
+  font-weight: 700;
+  color: rgb(235, 99, 9);
+}
+
+.back-dashboard {
+  margin-top: 4px;
+  font-size: 20px;
+  color: #ffffff;
+  /* ✅ WHITE color */
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.back-dashboard:hover {
+  text-decoration: underline;
+}
+
+.navbar-right .nav-link {
+  color: white;
+  font-size: 30px;
+}

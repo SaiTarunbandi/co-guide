@@ -1,0 +1,222 @@
+* {
+  font-family: 'Times New Roman', serif;
+}
+
+body {
+  background: url("../assets/background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* 🔹 NAVBAR */
+.navbar {
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  background-color: #0f172a;
+  color: white;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-left {
+  font-size: 40px;
+  /* Increased from 32px */
+  font-weight: bold;
+  color: #f97316;
+  /* Solid Orange */
+  letter-spacing: 1px;
+}
+
+.navbar-right {
+  font-size: 30px;
+  /* Increased from 18px */
+  font-weight: bold;
+  cursor: pointer;
+  color: #cbd5e1;
+  transition: color 0.2s;
+}
+
+.navbar-right:hover {
+  color: #fff;
+}
+
+/* 🔹 CENTER SEARCH */
+.SearchWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+}
+
+/* 🔹 SEARCH BAR */
+.SearchBar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  /* Slightly lighter */
+  padding: 12px;
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+}
+
+.Input {
+  width: 600px;
+  /* Wider */
+  height: 64px;
+  /* Taller */
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 16px;
+  padding: 0 24px;
+  border: 2px solid transparent;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.Input:focus-within {
+  border-color: #f97316;
+}
+
+.InputText {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  font-size: 22px;
+  /* Larger input text */
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.InputText::placeholder {
+  color: #64748b;
+  font-weight: normal;
+}
+
+.imglogo {
+  width: 28px;
+  margin-right: 16px;
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+/* 🔹 BUTTON */
+.Submitbtn {
+  height: 64px;
+  padding: 0 36px;
+  background-color: #f97316;
+  /* Solid color */
+  border: none;
+  border-radius: 16px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.Submitbtn:hover {
+  background-color: #ea580c;
+}
+
+/* 🔹 TEXT */
+.slogan {
+  margin-top: 50px;
+  font-size: 72px;
+  /* Huge font */
+  font-weight: bold;
+  text-align: center;
+  color: #ffffff;
+  /* Solid White */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  /* Strong shadow for contrast */
+}
+
+/* 🔹 RESULTS */
+.ResultButton {
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: white;
+  color: #0f172a;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 90px;
+}
+
+.ResultButton:hover {
+  transform: translateY(-4px);
+  background: white;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-color: #f97316;
+  color: #ea580c;
+}
+
+/* 🔹 GRID LAYOUT */
+.ResultsContainer {
+  margin: 60px auto;
+  width: 90%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 20px;
+}
+
+.no-result {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 28px;
+  color: #ef4444;
+  font-weight: bold;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background-color: #020617;
+}
+
+.navbar-left {
+  display: flex;
+  flex-direction: column;
+  /* 🔑 stack vertically */
+  align-items: flex-start;
+}
+
+.brand {
+  font-size: 50px;
+  font-weight: bold;
+  color: rgb(255, 119, 0);
+  line-height: 1.2;
+}
+
+.back-link {
+  margin-top: 4px;
+  font-size: 20px;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.navbar-right {
+  color: white;
+  font-size: 20px;
+}

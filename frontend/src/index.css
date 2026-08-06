@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* 🔹 GLOBAL NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background-color: #020617;
+  height: auto;
+  /* Let it grow if needed, or fix it */
+}
+
+.navbar-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.brand {
+  font-size: 50px;
+  font-weight: bold;
+  color: rgb(255, 119, 0);
+  line-height: 1.2;
+}
+
+.back-link {
+  margin-top: 4px;
+  font-size: 20px;
+  cursor: pointer;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.navbar-right {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+.no-scroll {
+  overflow-x: hidden;
+}

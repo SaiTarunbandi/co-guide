@@ -1,0 +1,295 @@
+/* body {
+  background: #444;
+}
+
+.resume-page {
+  width: 850px;
+  margin: 30px auto;
+  padding: 40px;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  color: #111;
+}
+
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #000;
+  padding-bottom: 20px;
+}
+
+.header-text {
+  flex: 1;
+}
+
+.resume-photo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 2px solid #333;
+  margin-left: 30px;
+}
+
+h1 {
+  margin-bottom: 5px;
+  font-size: 32px;
+}
+
+.designation {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.objective {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.contact {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.contact-link {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+.summary {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  background: #000;
+  color: #fff;
+  padding: 6px 10px;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.list-item {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 5px;
+}
+
+.job {
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.print-btn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  border: 1px solid #000;
+  cursor: pointer;
+}
+
+@media print {
+  .print-btn {
+    display: none;
+  }
+} */
+
+/* PAGE BACKGROUND */
+body {
+  background: #444;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR (unchanged support) */
+.navbar {
+  background: #111;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.back-link {
+  margin-left: 15px;
+  cursor: pointer;
+  color: #ccc;
+}
+
+.back-link:hover {
+  color: #fff;
+}
+
+/* RESUME CONTAINER */
+.resume {
+  width: 900px;
+  margin: 30px auto;
+  display: flex;
+  background: #fff;
+}
+
+/* LEFT SIDEBAR */
+.left {
+  width: 30%;
+  background: #e5e2e2;
+  color: #000;
+  padding: 30px 25px;
+}
+
+.resume .photo-container {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px auto;
+}
+
+.profile {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.resume .points-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #28a745;
+  color: #000;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  border: 2px solid #0f0f0f;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.left h2 {
+  text-align: center;
+  margin: 10px 0 5px;
+}
+
+.role {
+  text-align: center;
+  font-size: 14px;
+  color: #0b0b0b;
+  margin-bottom: 25px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section h3 {
+  font-size: 14px;
+  font-weight: bold;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.section p {
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.section span {
+  color: #000;
+}
+
+.section ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.section ul li {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+/* RIGHT CONTENT */
+.right {
+  width: 70%;
+  padding: 35px;
+  color: #111;
+}
+
+.right-section {
+  margin-bottom: 25px;
+}
+
+.right-section h3 {
+  font-size: 16px;
+  font-weight: bold;
+  border-bottom: 2px solid #000;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.right-section p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.right-section ul {
+  padding-left: 20px;
+}
+
+.right-section ul li {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* SKILLS TAGS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills span {
+  background: #0e0e0e;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* PRINT BUTTON */
+.print-btn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* PRINT SETTINGS */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .navbar,
+  .print-btn,
+  .no-print {
+    display: none !important;
+  }
+
+  .resume {
+    margin: 0;
+    width: 100%;
+  }
+}

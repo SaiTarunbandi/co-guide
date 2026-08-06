@@ -1,0 +1,40 @@
+/* Google logo styling */
+#logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.g-line {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red {
+  background-color: #ea4335;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.yellow {
+  background-color: #fbbc05;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.green {
+  background-color: #34a853;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.blue {
+  background-color: #4285f4;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}

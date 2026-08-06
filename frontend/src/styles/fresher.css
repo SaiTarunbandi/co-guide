@@ -1,0 +1,115 @@
+.resume3 {
+    display: flex;
+    width: 900px;
+    margin: auto;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+/* LEFT */
+
+.left {
+    width: 300px;
+    background: #e6e6e6;
+    padding: 25px;
+}
+
+.resume3 .photo {
+    text-align: center;
+    margin-bottom: 25px;
+    position: relative;
+    display: inline-block;
+}
+
+.photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #2c6f8f;
+    object-fit: cover;
+}
+
+.resume3 .points-badge {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background: #0f5474;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    color: #2c6f8f;
+    margin-bottom: 10px;
+}
+
+.section ul {
+    padding-left: 18px;
+}
+
+.section li {
+    margin-bottom: 6px;
+}
+
+/* EDUCATION */
+
+.edu-item {
+    margin-bottom: 15px;
+}
+
+.edu-item h4 {
+    margin: 0;
+    color: #2c6f8f;
+}
+
+/* RIGHT */
+
+.right {
+    flex: 1;
+    padding: 40px;
+    background: white;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #2c6f8f;
+}
+
+.header h2 {
+    margin-top: 5px;
+    font-size: 18px;
+    color: #c03131;
+}
+
+/* EXPERIENCE */
+
+.exp-item {
+    margin-top: 20px;
+}
+
+.exp-item h4 {
+    margin-bottom: 5px;
+}
+
+.company {
+    font-weight: bold;
+    color: #c01f1f;
+}
+
+.exp-item ul {
+    padding-left: 18px;
+}
+
+.exp-item li {
+    margin-bottom: 6px;
+}
